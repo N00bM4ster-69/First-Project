@@ -13,3 +13,8 @@ I can now:
 2. Commit changes
 3. Connect GitHub
 4. Push my work to GitHub
+
+
+## Working from multiple computers
+
+This project is synced with GitHub.
