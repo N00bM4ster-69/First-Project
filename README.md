@@ -1,6 +1,15 @@
-    ## What I am learning
+## What I am learning
 
 - Git
 - GitHub
 - VS Code
 - Version control
+
+## My Git workflow
+
+I can now:
+
+1. Create a Git repository
+2. Commit changes
+3. Connect GitHub
+4. Push my work to GitHub
