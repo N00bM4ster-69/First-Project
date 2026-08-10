@@ -18,3 +18,7 @@ I can now:
 ## Working from multiple computers
 
 This project is synced with GitHub.
+
+## Learning Git
+
+I am learning how to work with GitHub from multiple computers.
